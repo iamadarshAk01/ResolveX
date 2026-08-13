@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ResolveX - Complaint Details</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="bg-light">
+<div class="container-fluid py-4">
+<div class="d-flex justify-content-between align-items-center mb-4">
+<div><h2 class="fw-bold">Complaint Details</h2><p class="text-muted">Review and manage complaint information.</p></div>
+<a href="complaints.html" class="btn btn-secondary"><i class="bi bi-arrow-left"></i> Back</a>
+</div>
+
+<div class="alert alert-warning d-flex justify-content-between">
+<span><strong>Complaint ID:</strong> CMP-2026-001</span>
+<span class="badge bg-warning text-dark">Pending</span>
+</div>
+
+<div class="row">
+<div class="col-lg-8">
+<div class="card shadow-sm border-0 mb-4">
+<div class="card-header bg-primary text-white"><h5 class="mb-0">Complaint Information</h5></div>
+<div class="card-body">
+<div class="row">
+<div class="col-md-6"><strong>Title</strong><p>Broken Computer Systems</p></div>
+<div class="col-md-6"><strong>Department</strong><p>Computer Lab</p></div>
+<div class="col-md-6"><strong>Category</strong><p>Infrastructure</p></div>
+<div class="col-md-6"><strong>Priority</strong><span class="badge bg-danger">High</span></div>
+<div class="col-12 mt-3"><strong>Description</strong><p>Several computers in Lab 2 are not functioning correctly, affecting practical classes.</p></div>
+</div>
+</div>
+</div>
+
+<div class="card shadow-sm border-0 mb-4">
+<div class="card-header bg-info text-white"><h5 class="mb-0">Attachments</h5></div>
+<div class="card-body text-center">
+<div class="border rounded p-5 text-muted">
+<i class="bi bi-image fs-1"></i>
+<p class="mt-2">Evidence Preview</p>
+<button class="btn btn-outline-primary">View Attachment</button>
+</div>
+</div>
+</div>
+
+<div class="card shadow-sm border-0">
+<div class="card-header bg-success text-white"><h5 class="mb-0">Timeline</h5></div>
+<div class="card-body">
+<ul class="list-group list-group-flush">
+<li class="list-group-item">Complaint Submitted</li>
+<li class="list-group-item">Assigned to Computer Lab</li>
+<li class="list-group-item">Pending Review</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="col-lg-4">
+<div class="card shadow-sm border-0 mb-4">
+<div class="card-header bg-dark text-white"><h5 class="mb-0">Student Information</h5></div>
+<div class="card-body">
+<p><strong>Name:</strong> Rahul Kumar</p>
+<p><strong>Register No:</strong> 22BCA101</p>
+<p><strong>Email:</strong> rahul@example.com</p>
+<p><strong>Phone:</strong> +91 9876543210</p>
+</div>
+</div>
+
+<div class="card shadow-sm border-0">
+<div class="card-header bg-secondary text-white"><h5 class="mb-0">Update Complaint</h5></div>
+<div class="card-body">
+<label class="form-label">Status</label>
+<select class="form-select mb-3">
+<option>Pending</option>
+<option>In Progress</option>
+<option>Resolved</option>
+<option>Rejected</option>
+</select>
+
+<label class="form-label">Department</label>
+<select class="form-select mb-3">
+<option>Computer Lab</option>
+<option>Library</option>
+<option>Hostel</option>
+<option>Transport</option>
+</select>
+
+<label class="form-label">Priority</label>
+<select class="form-select mb-3">
+<option>Low</option>
+<option selected>High</option>
+<option>Critical</option>
+</select>
+
+<label class="form-label">Admin Notes</label>
+<textarea class="form-control mb-3" rows="5"></textarea>
+
+<button class="btn btn-success w-100" id="saveBtn">Save Changes</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+document.getElementById('saveBtn').addEventListener('click',()=>alert('Complaint updated successfully!'));
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

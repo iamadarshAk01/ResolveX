@@ -1,30 +1,71 @@
 const registerForm = document.getElementById("registerForm");
 
-registerForm.addEventListener("submit", (e) => {
+registerForm.addEventListener("submit", async (e) => {
 
     e.preventDefault();
 
     const full_name = document.getElementById("full_name").value.trim();
     const email = document.getElementById("email").value.trim();
     const password = document.getElementById("password").value.trim();
+    const department = document.getElementById("department").value.trim();
+    const phone = document.getElementById("phone").value.trim();
 
     if (!full_name || !email || !password) {
-        alert("Please fill all fields.");
+
+        alert("Please fill all required fields.");
+
         return;
+
     }
 
-    // Temporary Demo Mode
-    // Backend will be connected later
+    try {
 
-    const user = {
-        full_name,
-        email
-    };
+        const response = await fetch("http://localhost:5000/api/auth/register", {
 
-    localStorage.setItem("resolvex_user", JSON.stringify(user));
+            method: "POST",
 
-    alert("Registration Successful!");
+            headers: {
 
-    window.location.href = "login.html";
+                "Content-Type": "application/json"
+
+            },
+
+            body: JSON.stringify({
+
+                full_name,
+                email,
+                password,
+                department,
+                phone
+
+            })
+
+        });
+
+        const data = await response.json();
+
+        if (data.success) {
+
+            alert("Registration Successful!");
+
+            window.location.href = "login.html";
+
+        }
+
+        else {
+
+            alert(data.message);
+
+        }
+
+    }
+
+    catch (error) {
+
+        console.error(error);
+
+        alert("Server Error");
+
+    }
 
 });

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ResolveX - Student Dashboard</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/dashboard.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="dashboard">
+<aside class="sidebar">
+<div class="logo"><h2>ResolveX</h2><p>Student Panel</p></div>
+<ul class="menu">
+<li class="active"><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+<li><a href="report.html"><i class="fa-solid fa-plus"></i> Report Issue</a></li>
+<li><a href="my-reports.html"><i class="fa-solid fa-folder-open"></i> My Reports</a></li>
+<li><a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a></li>
+<li><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+</ul></aside>
+<main class="main-content">
+<header class="topbar"><div><h1>Welcome Back 👋</h1><p>Track and manage your complaints easily.</p></div>
+<div class="profile"><img src="https://ui-avatars.com/api/?name=Student&background=0D8ABC&color=fff"><span>Student</span></div></header>
+<section class="stats">
+<div class="card"><i class="fa-solid fa-file-circle-plus"></i><h3>12</h3><p>Total Complaints</p></div>
+<div class="card"><i class="fa-solid fa-spinner"></i><h3>4</h3><p>In Progress</p></div>
+<div class="card"><i class="fa-solid fa-circle-check"></i><h3>7</h3><p>Resolved</p></div>
+<div class="card"><i class="fa-solid fa-clock"></i><h3>1</h3><p>Pending</p></div>
+</section>
+<section class="quick-actions"><h2>Quick Actions</h2><div class="actions">
+<a class="action-card" href="report.html"><i class="fa-solid fa-plus"></i><h3>New Complaint</h3></a>
+<a class="action-card" href="my-reports.html"><i class="fa-solid fa-list"></i><h3>View Reports</h3></a>
+<a class="action-card" href="profile.html"><i class="fa-solid fa-user-gear"></i><h3>Edit Profile</h3></a>
+</div></section>
+<section class="recent">
+<div class="section-header"><h2>Recent Complaints</h2><a href="my-reports.html">View All</a></div>
+<table><thead><tr><th>ID</th><th>Category</th><th>Title</th><th>Status</th><th>Date</th></tr></thead>
+<tbody>
+<tr><td>#RX1021</td><td>Maintenance</td><td>Broken Classroom Fan</td><td><span class="status progress">In Progress</span></td><td>17 Jul 2026</td></tr>
+<tr><td>#RX1020</td><td>IT</td><td>WiFi Not Working</td><td><span class="status resolved">Resolved</span></td><td>15 Jul 2026</td></tr>
+<tr><td>#RX1018</td><td>Library</td><td>Missing Books</td><td><span class="status pending">Pending</span></td><td>12 Jul 2026</td></tr>
+</tbody></table>
+</section>
+</main></div>
+<script src="assets/js/dashboard.js"></script>
+</body>
+</html>

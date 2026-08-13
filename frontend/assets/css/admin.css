@@ -1,0 +1,719 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* Sidebar */
+
+nav{
+    min-height:100vh;
+    transition:.3s;
+}
+
+nav h2{
+    font-weight:700;
+}
+
+nav .nav-link{
+    color:white !important;
+    border-radius:10px;
+    padding:12px 15px;
+    transition:.3s;
+}
+
+nav .nav-link:hover{
+    background:rgba(255,255,255,.15);
+    transform:translateX(5px);
+}
+
+nav .active{
+    background:white !important;
+    color:#0d6efd !important;
+}
+
+/* Topbar */
+
+.bg-white{
+    border-radius:0;
+}
+
+/* Cards */
+
+.card{
+    border:none;
+    border-radius:18px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(0,0,0,.1);
+}
+
+.card-body h6{
+    color:#777;
+    font-weight:500;
+}
+
+.card-body h2{
+    font-weight:700;
+}
+
+/* Table */
+
+.table{
+    margin-bottom:0;
+}
+
+.table th{
+    font-weight:600;
+}
+
+/* Progress */
+
+.progress{
+    height:10px;
+    border-radius:20px;
+}
+
+/* Buttons */
+
+.btn-primary{
+    border-radius:10px;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    nav{
+        width:80px !important;
+    }
+
+    nav h2,
+    nav small{
+        display:none;
+    }
+
+    nav .nav-link{
+        text-align:center;
+    }
+
+}
+.stats-card{
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.stats-card:hover{
+    transform:translateY(-8px);
+}
+
+.icon-box{
+
+    width:65px;
+    height:65px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:18px;
+
+    font-size:28px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+.counter{
+
+    font-size:38px;
+    font-weight:700;
+
+}
+.timeline-item{
+    padding:8px 0;
+    transition:.3s;
+}
+
+.timeline-item:hover{
+    padding-left:12px;
+}
+
+.card-header{
+    font-weight:600;
+}
+/* ===========================
+   USERS MANAGEMENT PAGE
+=========================== */
+
+.stats-card{
+    border-radius:15px;
+    transition:.3s;
+}
+
+.stats-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(0,0,0,.12);
+}
+
+.stats-card small{
+    color:#6c757d;
+    font-size:15px;
+}
+
+.stats-card h2{
+    font-size:35px;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.form-control,
+.form-select{
+    border-radius:10px;
+    height:46px;
+}
+
+.table{
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.table thead{
+    background:#0d6efd;
+    color:#fff;
+}
+
+.table thead th{
+    color:#fff;
+    border:none;
+    padding:16px;
+}
+
+.table td{
+    vertical-align:middle;
+    padding:18px 16px;
+}
+
+.table tbody tr{
+    transition:.25s;
+}
+
+.table tbody tr:hover{
+    background:#f3f8ff;
+}
+
+.badge{
+    font-size:.85rem;
+    padding:8px 12px;
+    border-radius:30px;
+}
+
+.btn-info,
+.btn-success,
+.btn-danger{
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    padding:0;
+    transition:.25s;
+}
+
+.btn-info:hover,
+.btn-success:hover,
+.btn-danger:hover{
+    transform:scale(1.1);
+}
+
+.pagination .page-link{
+    border-radius:8px;
+    margin-left:5px;
+}
+
+.pagination .active .page-link{
+    background:#0d6efd;
+    border-color:#0d6efd;
+}
+
+@media(max-width:768px){
+
+.stats-card{
+margin-bottom:15px;
+}
+
+.table{
+font-size:14px;
+}
+
+.btn-info,
+.btn-success,
+.btn-danger{
+width:34px;
+height:34px;
+}
+
+}
+/* ======================================
+   SETTINGS PAGE
+====================================== */
+
+.card {
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.card-header {
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #555;
+}
+
+.form-control,
+.form-select {
+    height: 45px;
+    border-radius: 10px;
+}
+
+textarea.form-control {
+    height: auto;
+    resize: none;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 .2rem rgba(13,110,253,.15);
+}
+
+.form-check-input {
+    width: 45px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.form-check-label {
+    margin-left: 8px;
+    font-weight: 500;
+}
+
+.btn-lg {
+    padding: 12px 30px;
+    border-radius: 10px;
+}
+
+.btn {
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+@media(max-width:768px){
+
+    .text-end{
+        text-align:center !important;
+    }
+
+    .btn-lg{
+        width:100%;
+    }
+
+}
+/* ==========================================
+   DEPARTMENTS PAGE
+========================================== */
+
+.stats-card {
+    border-radius: 15px;
+    transition: all .3s ease;
+}
+
+.stats-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,.08);
+}
+
+.stats-card h2{
+    font-weight:700;
+    margin-top:8px;
+}
+
+.table{
+    margin-bottom:0;
+}
+
+.table thead th{
+    font-weight:600;
+    vertical-align:middle;
+}
+
+.table tbody td{
+    vertical-align:middle;
+}
+
+.table tbody tr:hover{
+    background:#f8fbff;
+}
+
+.badge{
+    padding:8px 12px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+.btn-info,
+.btn-success,
+.btn-danger{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.pagination .page-link{
+    border-radius:8px;
+    margin:0 3px;
+}
+
+.card{
+    border-radius:15px;
+}
+
+.form-control,
+.form-select{
+    border-radius:10px;
+    height:45px;
+}
+
+@media(max-width:768px){
+
+    .stats-card{
+        margin-bottom:15px;
+    }
+
+    .table-responsive{
+        font-size:14px;
+    }
+
+}
+/* ==========================================
+   COMPLAINT DETAILS PAGE
+========================================== */
+
+.details-card{
+    border-radius:15px;
+    transition:.3s ease;
+}
+
+.details-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+}
+
+.details-card .card-header{
+    font-weight:600;
+    font-size:16px;
+}
+
+.form-control,
+.form-select{
+    border-radius:10px;
+}
+
+.form-control:focus,
+.form-select:focus{
+    box-shadow:0 0 0 .2rem rgba(13,110,253,.15);
+}
+
+.badge{
+    padding:8px 12px;
+    border-radius:20px;
+}
+
+.list-group-item{
+    border:none;
+    border-left:4px solid #0d6efd;
+    margin-bottom:10px;
+    border-radius:8px;
+    background:#f8f9fa;
+}
+
+textarea{
+    resize:none;
+}
+
+.alert{
+    border-radius:12px;
+}
+
+.btn{
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.border.rounded{
+    border-style:dashed !important;
+    border-width:2px !important;
+}
+
+@media(max-width:768px){
+
+    .card{
+        margin-bottom:20px;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+}
+/* ==========================================
+   REPORTS PAGE
+========================================== */
+
+.report-card{
+    border-radius:15px;
+    transition:all .3s ease;
+}
+
+.report-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+}
+
+.report-card h2{
+    font-weight:700;
+}
+
+.card{
+    border-radius:15px;
+}
+
+.card-header{
+    font-weight:600;
+}
+
+canvas{
+    max-height:320px;
+}
+
+.table{
+    margin-bottom:0;
+}
+
+.table thead th{
+    vertical-align:middle;
+    font-weight:600;
+}
+
+.table tbody td{
+    vertical-align:middle;
+}
+
+.table tbody tr:hover{
+    background:#f8fbff;
+}
+
+.badge{
+    padding:8px 12px;
+    border-radius:20px;
+}
+
+.btn{
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.pagination .page-link{
+    border-radius:8px;
+}
+
+@media(max-width:768px){
+
+    .btn{
+        width:100%;
+        margin-bottom:10px;
+    }
+
+    canvas{
+        max-height:250px;
+    }
+
+}
+/* ==========================================
+   ResolveX Enterprise Dashboard Layout
+========================================== */
+
+.wrapper{
+    display:flex;
+    min-height:100vh;
+    background:#f4f7fc;
+}
+
+#sidebar{
+    width:260px;
+    min-width:260px;
+    background:#0d6efd;
+    color:#fff;
+    position:fixed;
+    height:100vh;
+    left:0;
+    top:0;
+    overflow-y:auto;
+    box-shadow:4px 0 15px rgba(0,0,0,.1);
+}
+
+#content{
+    margin-left:260px;
+    width:calc(100% - 260px);
+    padding:25px;
+}
+
+.sidebar-header{
+    padding:25px;
+}
+
+.sidebar-header h2{
+    color:#fff;
+    font-weight:700;
+}
+
+.sidebar-header p{
+    color:rgba(255,255,255,.8);
+    margin-bottom:0;
+}
+
+#sidebar ul{
+    padding:0;
+}
+
+#sidebar li{
+    list-style:none;
+}
+
+#sidebar a{
+    display:block;
+    padding:14px 24px;
+    color:#fff;
+    text-decoration:none;
+    transition:.25s;
+}
+
+#sidebar a:hover{
+    background:rgba(255,255,255,.12);
+}
+
+#sidebar li.active a{
+    background:#fff;
+    color:#0d6efd;
+    font-weight:600;
+}
+
+.dashboard-card{
+    border-radius:18px;
+}
+
+.dashboard-card h2{
+    font-size:34px;
+    font-weight:700;
+}
+
+.dashboard-icon{
+    width:65px;
+    height:65px;
+    border-radius:18px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+}
+
+.card{
+    border-radius:18px;
+}
+
+.card-header{
+    background:#fff;
+    font-weight:600;
+}
+
+footer{
+    padding:20px 0;
+}
+
+@media(max-width:992px){
+
+#sidebar{
+    width:80px;
+    min-width:80px;
+}
+
+.sidebar-header h2,
+.sidebar-header p{
+    display:none;
+}
+
+#sidebar a{
+    text-align:center;
+    padding:18px 10px;
+}
+
+#content{
+    margin-left:80px;
+    width:calc(100% - 80px);
+}
+
+}
+.card{
+    border:none;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.card-header{
+    background:#fff;
+    border-bottom:1px solid #eee;
+    font-weight:600;
+}
+
+.table-responsive{
+    overflow-x:auto;
+}
+
+canvas{
+    width:100%!important;
+    height:300px!important;
+}
+
+.progress{
+    height:12px;
+    border-radius:20px;
+}

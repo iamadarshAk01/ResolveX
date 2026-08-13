@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResolveX - Reports</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../assets/css/admin.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="bg-light">
+
+<div class="container-fluid py-4">
+
+    <!-- Header -->
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <div>
+            <h2 class="fw-bold">Reports & Analytics</h2>
+            <p class="text-muted">Complaint statistics and performance overview.</p>
+        </div>
+
+        <div>
+
+            <button class="btn btn-success me-2">
+                <i class="bi bi-file-earmark-excel"></i>
+                Export Excel
+            </button>
+
+            <button class="btn btn-danger">
+                <i class="bi bi-file-earmark-pdf"></i>
+                Export PDF
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Statistics -->
+
+    <div class="row g-4 mb-4">
+
+        <div class="col-lg-3">
+
+            <div class="card shadow border-0 stats-card">
+
+                <div class="card-body">
+
+                    <small>Total Complaints</small>
+
+                    <h2 class="counter">156</h2>
+
+                    <span class="text-primary">Overall</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3">
+
+            <div class="card shadow border-0 stats-card">
+
+                <div class="card-body">
+
+                    <small>Resolved</small>
+
+                    <h2 class="counter">98</h2>
+
+                    <span class="text-success">Completed</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3">
+
+            <div class="card shadow border-0 stats-card">
+
+                <div class="card-body">
+
+                    <small>Pending</small>
+
+                    <h2 class="counter">38</h2>
+
+                    <span class="text-warning">Waiting</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3">
+
+            <div class="card shadow border-0 stats-card">
+
+                <div class="card-body">
+
+                    <small>Rejected</small>
+
+                    <h2 class="counter">20</h2>
+
+                    <span class="text-danger">Closed</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Charts -->
+
+    <div class="row">
+
+        <div class="col-lg-6 mb-4">
+
+            <div class="card shadow border-0">
+
+                <div class="card-header bg-primary text-white">
+                    Complaint Status
+                </div>
+
+                <div class="card-body">
+
+                    <canvas id="statusChart"></canvas>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-6 mb-4">
+
+            <div class="card shadow border-0">
+
+                <div class="card-header bg-success text-white">
+                    Department Wise Complaints
+                </div>
+
+                <div class="card-body">
+
+                    <canvas id="departmentChart"></canvas>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Recent Report -->
+
+    <div class="card shadow border-0">
+
+        <div class="card-header bg-dark text-white">
+
+            Recent Complaint Summary
+
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="table table-hover mb-0">
+
+                <thead class="table-light">
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Department</th>
+                    <th>Total</th>
+                    <th>Resolved</th>
+                    <th>Pending</th>
+                    <th>Success Rate</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody>
+
+                <tr>
+
+                    <td>D001</td>
+                    <td>Computer Lab</td>
+                    <td>45</td>
+                    <td>35</td>
+                    <td>10</td>
+                    <td><span class="badge bg-success">78%</span></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>D002</td>
+                    <td>Library</td>
+                    <td>30</td>
+                    <td>24</td>
+                    <td>6</td>
+                    <td><span class="badge bg-success">80%</span></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>D003</td>
+                    <td>Hostel</td>
+                    <td>22</td>
+                    <td>13</td>
+                    <td>9</td>
+                    <td><span class="badge bg-warning text-dark">59%</span></td>
+
+                </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../assets/js/reports.js"></script>
+
+</body>
+
+</html>

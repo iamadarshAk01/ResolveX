@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResolveX | Report Complaint</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/report.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>ResolveX</h2>
+                <p>Student Panel</p>
+            </div>
+
+            <ul>
+
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fa-solid fa-house"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li class="active">
+                    <a href="#">
+                        <i class="fa-solid fa-pen"></i>
+                        Report Issue
+                    </a>
+                </li>
+
+                <li>
+                    <a href="my-reports.html">
+                        <i class="fa-solid fa-folder"></i>
+                        My Reports
+                    </a>
+                </li>
+
+                <li>
+                    <a href="profile.html">
+                        <i class="fa-solid fa-user"></i>
+                        Profile
+                    </a>
+                </li>
+
+                <li>
+                    <a href="index.html">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                        Logout
+                    </a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <!-- Main -->
+        <main class="main">
+
+            <div class="topbar">
+
+                <h1>Report New Complaint</h1>
+
+                <div class="user">
+                    <i class="fa-solid fa-circle-user"></i>
+                    Student
+                </div>
+
+            </div>
+
+            <div class="form-card">
+
+                <form id="complaintForm">
+
+                    <div class="input-group">
+
+                        <label>Complaint Title</label>
+
+                       <input
+    type="text"
+    id="title"
+    name="title"
+    placeholder="Enter complaint title"
+    required>
+
+                    </div>
+
+                    <div class="row">
+
+                        <div class="input-group">
+
+                            <label>Category</label>
+
+                            <select id="category" name="category">
+
+                                <option>Select Category</option>
+                                <option>Maintenance</option>
+                                <option>Electricity</option>
+                                <option>Water</option>
+                                <option>Internet</option>
+                                <option>Library</option>
+                                <option>Cafeteria</option>
+                                <option>Transport</option>
+                                <option>Hostel</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label>Priority</label>
+
+                            <select id="priority" name="priority">
+
+                                <option>Low</option>
+                                <option>Medium</option>
+                                <option>High</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Location</label>
+
+                       <input
+    type="text"
+    id="department"
+    name="department">
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Description</label>
+<textarea
+    id="description"
+    name="description"
+    rows="7"
+    placeholder="Describe the issue clearly..."
+    required></textarea>
+                    </div>
+
+                    <div class="input-group">
+
+                        <label>Upload Image</label>
+
+                        <input
+    type="file"
+    id="attachment"
+    name="attachment">
+
+                    </div>
+
+                    <div class="buttons">
+
+                        <button type="reset" class="reset">
+                            Reset
+                        </button>
+
+                        <button type="submit" class="submit">
+                            Submit Complaint
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="assets/js/report.js"></script>
+
+</body>
+
+</html>
